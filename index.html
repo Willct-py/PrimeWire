@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prime Wire | Certified London Electricians | EIC & EICR Specialists</title>
+  <meta name="description" content="Prime Wire are certified London electricians established in 1997. NICEIC registered, BS 7671 compliant installs, EIC/EICR certification, EV chargers, rewires, and same-day emergency callouts.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Prime Wire | Safe, certified, and built to last.">
+  <meta property="og:description" content="Certified electrical contractor in London since 1997. Domestic, commercial, EV, solar and emergency electrical works with full certification.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #111111;
+      --navy: #0f1f3d;
+      --yellow: #f7c948;
+      --muted: #595959;
+      --line: #dadde2;
+      --dark: #0b1630;
+      --max: 1160px;
+      --header-h: 78px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", Arial, sans-serif;
+      font-weight: 400;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    .container {
+      width: min(100% - 3.5rem, var(--max));
+      margin-inline: auto;
+    }
+
+    .section {
+      padding: 6.5rem 0;
+      scroll-margin-top: calc(var(--header-h) + 16px);
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      font-weight: 800;
+      margin-bottom: 1rem;
+      color: var(--navy);
+    }
+
+    .section-intro {
+      max-width: 66ch;
+      color: var(--muted);
+      margin-bottom: 2.6rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0.75rem 1.3rem;
+      border: 2px solid transparent;
+      font-weight: 600;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--yellow);
+      border-color: var(--yellow);
+      color: var(--text);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(0.96);
+    }
+
+    .btn-outline {
+      border-color: var(--navy);
+      color: var(--navy);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: var(--bg);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      min-height: var(--header-h);
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .brand {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--navy);
+      justify-self: start;
+    }
+
+    .header-phone {
+      justify-self: center;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .header-actions {
+      justify-self: end;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      width: 20px;
+      height: 2px;
+      background: var(--navy);
+      transition: all 0.2s ease;
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    .mobile-menu {
+      display: none;
+      border-top: 1px solid var(--line);
+      padding: 1rem 0 1.3rem;
+    }
+
+    .mobile-menu.open {
+      display: block;
+    }
+
+    .mobile-links {
+      display: grid;
+      gap: 0.7rem;
+    }
+
+    .mobile-links a {
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .hero {
+      min-height: calc(100vh - var(--header-h));
+      min-height: calc(100dvh - var(--header-h));
+      display: flex;
+      align-items: center;
+      background: var(--bg);
+      padding: 4rem 0;
+    }
+
+    .hero-title {
+      font-size: clamp(2.4rem, 8vw, 5rem);
+      line-height: 1.03;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.03em;
+      max-width: 12ch;
+    }
+
+    .hero-subtitle {
+      margin-top: 1.35rem;
+      max-width: 62ch;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .hero-actions {
+      margin-top: 2rem;
+      display: flex;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+    }
+
+    .trust-strip {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      padding: 1rem 0;
+      background: #fafbfc;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.8rem;
+    }
+
+    .trust-item {
+      font-weight: 600;
+      color: var(--navy);
+      font-size: 0.98rem;
+    }
+
+    .cards-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      padding: 1.3rem;
+      background: #ffffff;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      line-height: 1.25;
+      margin-bottom: 0.65rem;
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .social-proof {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .social-proof .section-title,
+    .social-proof .card h3,
+    .social-proof .card p {
+      color: #ffffff;
+    }
+
+    .social-proof .card {
+      border-color: #2b3f6a;
+      background: #12254a;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+
+    .step {
+      border: 1px solid var(--line);
+      padding: 1.2rem;
+    }
+
+    .step-number {
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 1.8rem;
+      line-height: 1;
+      margin-bottom: 0.45rem;
+      display: inline-block;
+    }
+
+    .step h3 {
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 0.35rem;
+      font-size: 1.08rem;
+    }
+
+    .step p {
+      color: var(--muted);
+    }
+
+    .final-cta {
+      background: var(--yellow);
+      color: var(--text);
+      text-align: center;
+    }
+
+    .final-cta h2 {
+      color: var(--text);
+      max-width: 22ch;
+      margin-inline: auto;
+    }
+
+    .final-cta .btn {
+      margin-top: 1rem;
+      border-color: var(--text);
+      background: transparent;
+      color: var(--text);
+    }
+
+    .final-cta .btn:hover {
+      background: var(--text);
+      color: #ffffff;
+    }
+
+    .category {
+      margin-bottom: 2.3rem;
+    }
+
+    .category h3 {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 0.9rem;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 1.4rem;
+      align-items: stretch;
+    }
+
+    .about-panel {
+      border: 1px solid var(--line);
+      padding: 1.3rem;
+    }
+
+    .about-panel p + p {
+      margin-top: 0.85rem;
+    }
+
+    .about-aside {
+      border: 1px solid var(--line);
+      padding: 1.3rem;
+      background: #fafbfc;
+    }
+
+    .about-aside h3 {
+      margin-bottom: 0.6rem;
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .gallery-wrap {
+      background: var(--dark);
+      color: #ffffff;
+    }
+
+    .gallery-wrap .section-title,
+    .gallery-wrap .section-intro {
+      color: #ffffff;
+    }
+
+    .filters {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.25rem;
+    }
+
+    .filter-btn {
+      border: 1px solid #4b5f88;
+      background: transparent;
+      color: #ffffff;
+      font-weight: 600;
+      padding: 0.46rem 0.8rem;
+      cursor: pointer;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      border-color: var(--yellow);
+      color: var(--yellow);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.85rem;
+    }
+
+    .gallery-card {
+      border: 1px solid #314871;
+      background: #142750;
+      padding: 1rem;
+      min-height: 108px;
+      display: flex;
+      align-items: flex-end;
+      font-weight: 600;
+      color: #e8edf8;
+      line-height: 1.35;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 1.4rem;
+    }
+
+    .form {
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .field {
+      display: grid;
+      gap: 0.35rem;
+    }
+
+    .field label {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      border: 1px solid var(--line);
+      padding: 0.68rem 0.74rem;
+      min-height: 46px;
+      color: var(--text);
+      background: #ffffff;
+    }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 125px;
+    }
+
+    .error-text {
+      color: #b42318;
+      font-size: 0.9rem;
+      min-height: 1.2em;
+    }
+
+    .form-success {
+      display: none;
+      border: 1px solid var(--yellow);
+      background: #fff9ea;
+      padding: 0.8rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .form-success.show {
+      display: block;
+    }
+
+    .contact-aside {
+      border: 1px solid var(--line);
+      padding: 1.25rem;
+    }
+
+    .contact-aside h3 {
+      color: var(--navy);
+      font-weight: 800;
+      margin-bottom: 0.85rem;
+    }
+
+    .contact-aside p {
+      margin-bottom: 0.8rem;
+      color: var(--muted);
+    }
+
+    .contact-aside a:hover {
+      text-decoration: underline;
+    }
+
+    .whatsapp-btn {
+      width: 100%;
+      margin-bottom: 0.9rem;
+      border-color: #25d366;
+      background: #25d366;
+      color: #0f2a1a;
+    }
+
+    .site-footer {
+      background: var(--dark);
+      color: #ffffff;
+      padding: 3rem 0 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr;
+      gap: 1rem;
+      padding-bottom: 1.5rem;
+    }
+
+    .footer-col h4 {
+      color: #ffffff;
+      font-size: 1.04rem;
+      margin-bottom: 0.55rem;
+      font-weight: 600;
+    }
+
+    .footer-col a,
+    .footer-col p {
+      color: #d9e1f1;
+      margin-bottom: 0.45rem;
+      display: block;
+    }
+
+    .footer-col a:hover {
+      color: var(--yellow);
+    }
+
+    .copyright {
+      border-top: 1px solid #2f436a;
+      padding: 0.9rem 0;
+      text-align: center;
+      color: #b9c6df;
+      font-size: 0.92rem;
+    }
+
+    .back-to-top {
+      position: fixed;
+      right: 1rem;
+      bottom: 1rem;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--line);
+      background: #ffffff;
+      color: var(--navy);
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 999;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1024px) {
+      .cards-3,
+      .steps,
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 840px) {
+      .container {
+        width: min(100% - 2rem, var(--max));
+      }
+
+      .header-inner {
+        grid-template-columns: auto 1fr auto;
+      }
+
+      .header-actions {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .header-phone {
+        justify-self: start;
+      }
+
+      .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about-grid,
+      .contact-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .section {
+        padding: 5.1rem 0;
+      }
+
+      .cards-3,
+      .steps,
+      .gallery-grid,
+      .trust-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">PRIME WIRE</a>
+      <a class="header-phone" href="tel:07700923456">07700 923456</a>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="#contact">Get a Quote</a>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu">
+      <div class="container mobile-links">
+        <a href="#home">Home</a>
+        <a href="#services-page">Services</a>
+        <a href="#about-page">About</a>
+        <a href="#gallery-page">Gallery</a>
+        <a href="#contact-page">Contact</a>
+        <a class="btn btn-primary" href="#contact">Get a Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="container">
+        <h1 class="hero-title reveal">Safe installs. Signed paperwork. Every time.</h1>
+        <p class="hero-subtitle reveal">Prime Wire provides certified domestic and commercial electrical services across London, from urgent fault-finding to full rewires, EV chargers and compliant certification.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#contact">Get a Quote</a>
+          <a class="btn btn-outline" href="#services-page">View Services</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <p class="trust-item">NICEIC Registered</p>
+        <p class="trust-item">£5m Insured</p>
+        <p class="trust-item">Free Quotes</p>
+        <p class="trust-item">Same Day Emergency</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Core electrical services</h2>
+        <p class="section-intro reveal">Work is completed to BS 7671 and signed off with the correct certification, whether you are upgrading a single board or rewiring an occupied property.</p>
+        <div class="cards-3">
+          <article class="card reveal">
+            <h3>Fuse Box Upgrades</h3>
+            <p>We replace outdated consumer units with metal-clad boards, RCBO protection and surge devices where required. Circuits are tested, labelled correctly, and signed off with a full Electrical Installation Certificate.</p>
+          </article>
+          <article class="card reveal">
+            <h3>EV Charger Installation</h3>
+            <p>Load calculations, earthing checks and dedicated circuit design are completed before any EV point is installed. We commission the charger, verify protective devices, and issue compliance certification for your records.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Full Rewiring</h3>
+            <p>We rewire homes and flats to current wiring regulations with planned phasing to reduce downtime. Final inspection and testing includes continuity, insulation resistance and RCD verification before handover.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Emergency Callouts</h3>
+            <p>From tripping circuits to burning smells at accessories, we isolate faults quickly and make safe. Immediate remedial works are followed by test results and documented recommendations for permanent repair.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Lighting Installation</h3>
+            <p>We install indoor and outdoor lighting with correct IP ratings, loop testing and protective bonding checks. Circuits are balanced and switched properly so your lighting layout is safe, compliant and practical.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Solar Panels</h3>
+            <p>Solar PV connections are installed with appropriate isolation, AC/DC protection and grid-compliant wiring. We test generation circuits and provide the commissioning paperwork required for safe ongoing operation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section social-proof">
+      <div class="container">
+        <h2 class="section-title reveal">Trusted by London homeowners and facilities teams</h2>
+        <div class="cards-3">
+          <article class="card reveal">
+            <h3>North Finchley</h3>
+            <p>"They found a failed neutral in the consumer unit, replaced damaged RCBOs, retested every final circuit, and issued the EIC the same day. Exactly what we needed before tenants moved in."</p>
+          </article>
+          <article class="card reveal">
+            <h3>Canary Wharf Office</h3>
+            <p>"Prime Wire traced repeated breaker trips to insulation breakdown in a ring final, rewired that section overnight, and provided clear test sheets for compliance records. Zero disruption the next morning."</p>
+          </article>
+          <article class="card reveal">
+            <h3>Richmond EV Install</h3>
+            <p>"They completed load assessment, upgraded the board with SPD protection, installed our 7.4kW charger and explained every test reading. Professional job with proper certification on handover."</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title reveal">How it works</h2>
+        <div class="steps">
+          <article class="step reveal">
+            <span class="step-number">1</span>
+            <h3>Scope and quote</h3>
+            <p>Send your job details and we confirm requirements, access and urgency before issuing a clear quote.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step-number">2</span>
+            <h3>Certified installation</h3>
+            <p>Works are completed to BS 7671 using tested materials, circuit protection and correct containment methods.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step-number">3</span>
+            <h3>Testing and paperwork</h3>
+            <p>You receive inspection results and certification such as EIC, Minor Works or EICR depending on the job.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Why choose Prime Wire</h2>
+        <div class="cards-3">
+          <article class="card reveal">
+            <h3>Certified Work</h3>
+            <p>Every installation is tested, documented and certified to the correct standard for domestic or commercial compliance. You receive paperwork that stands up with landlords, insurers and surveyors.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Same Day Emergency</h3>
+            <p>We respond quickly to dangerous faults, power loss and persistent tripping, with safe isolation as the first priority. Temporary or permanent repairs are completed with clear next-step advice.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Commercial Grade Finishing</h3>
+            <p>Containment lines, board labelling and accessory placement are finished to a standard expected on managed commercial sites. Neat work now means faster maintenance and fewer call-backs later.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Direct Engineer Access</h3>
+            <p>You speak directly with the engineer handling your works, not a call centre script. Technical decisions are explained in plain language before any variation is approved.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-cta">
+      <div class="container">
+        <h2 class="section-title reveal">Need compliant electrical work in London this week?</h2>
+        <a class="btn reveal" href="#contact">Book your electrical quote</a>
+      </div>
+    </section>
+
+    <section id="services-page" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Services</h2>
+        <p class="section-intro reveal">Organised by the work clients request most: domestic safety, renewables, and urgent/commercial support.</p>
+
+        <div class="category reveal">
+          <h3>Domestic Safety</h3>
+          <div class="cards-3">
+            <article class="card">
+              <h3>Consumer Unit Replacements</h3>
+              <p>Legacy boards are upgraded with RCBO and RCD protection, then tested to BS 7671 requirements. You receive a full EIC with circuit schedules and test values.</p>
+            </article>
+            <article class="card">
+              <h3>EICR Testing</h3>
+              <p>Electrical Installation Condition Reports are completed for landlords, homeowners and property managers. We code observations clearly and provide remedial recommendations with priority ratings.</p>
+            </article>
+            <article class="card">
+              <h3>Periodic Fault Investigation</h3>
+              <p>Intermittent trips, low insulation resistance and overloaded ring finals are diagnosed using calibrated test equipment. Results are documented with corrective actions and certification where applicable.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="category reveal">
+          <h3>EV and Solar</h3>
+          <div class="cards-3">
+            <article class="card">
+              <h3>Home EV Charger Installation</h3>
+              <p>Dedicated circuits, protective devices and earthing arrangements are verified before charger install. Final commissioning includes test evidence and the required certification documentation.</p>
+            </article>
+            <article class="card">
+              <h3>Solar PV Electrical Works</h3>
+              <p>AC/DC isolation, inverter connections and distribution board integration are carried out to current standards. We test generation circuits and provide the electrical sign-off paperwork.</p>
+            </article>
+            <article class="card">
+              <h3>Battery and Backup Integration</h3>
+              <p>Where battery systems are included, we install protection, switching and labelling for safe maintenance access. Final verification confirms correct operation under load and failsafe modes.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="category reveal">
+          <h3>Emergency and Commercial</h3>
+          <div class="cards-3">
+            <article class="card">
+              <h3>24/7 Electrical Fault Response</h3>
+              <p>We isolate hazards, restore safe power where possible and identify root causes fast. Follow-up remedial works are documented with certification aligned to the completed repairs.</p>
+            </article>
+            <article class="card">
+              <h3>Commercial Lighting and Power</h3>
+              <p>Office and retail circuits are installed or altered with proper load planning and circuit segregation. Testing and certification records are supplied for compliance and audit trails.</p>
+            </article>
+            <article class="card">
+              <h3>Landlord Remedial Packages</h3>
+              <p>After an unsatisfactory EICR, we complete remedial works to clear C1/C2 issues and improve FI items. Re-test documentation is issued so properties can be legally re-let with confidence.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about-page" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">About Prime Wire</h2>
+        <div class="about-grid">
+          <article class="about-panel reveal">
+            <p>Prime Wire was established in 1997 after seeing too many clients left with unsafe shortcuts, missing test records, and no one willing to stand behind the work. We built the company around one standard: if it is not safe, tested and documented, it is not finished.</p>
+            <p>From day one, our focus has been practical electrical engineering with transparent communication. We explain options before work starts, install to BS 7671, and leave every client with the right paperwork for insurance, compliance, and future maintenance.</p>
+            <p>Depending on the job, clients receive certification including EIC, Minor Electrical Installation Works Certificate, or EICR with clear codes and remedial actions. That is how we keep standards high and outcomes predictable.</p>
+          </article>
+          <aside class="about-aside reveal">
+            <h3>Safety First</h3>
+            <p>Risk controls, safe isolation and verified test procedures are mandatory on every job.</p>
+            <h3>Transparent Pricing</h3>
+            <p>Quotes are itemised and agreed before works begin, with no hidden extras.</p>
+            <h3>Respect for Homes</h3>
+            <p>Clean site practice, protected surfaces and tidy handover are part of every visit.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery-page" class="section gallery-wrap">
+      <div class="container">
+        <h2 class="section-title reveal">Gallery</h2>
+        <p class="section-intro reveal">Representative project placeholders across residential, commercial and renewables workstreams.</p>
+        <div class="filters reveal">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="residential">Residential</button>
+          <button type="button" class="filter-btn" data-filter="commercial">Commercial</button>
+          <button type="button" class="filter-btn" data-filter="renewables">Renewables</button>
+        </div>
+        <div class="gallery-grid">
+          <article class="gallery-card reveal" data-category="residential">Richmond townhouse consumer unit upgrade with full EIC and circuit relabelling.</article>
+          <article class="gallery-card reveal" data-category="commercial">City office lighting refit with emergency lighting test schedule and certification pack.</article>
+          <article class="gallery-card reveal" data-category="renewables">South London solar PV electrical connection with inverter commissioning checks.</article>
+          <article class="gallery-card reveal" data-category="residential">Kitchen rewire and final circuit testing in occupied family home in Wimbledon.</article>
+          <article class="gallery-card reveal" data-category="commercial">Retail distribution board fault diagnosis and overnight remedial containment works.</article>
+          <article class="gallery-card reveal" data-category="renewables">Detached property EV charger plus battery-ready board upgrade and SPD installation.</article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact-page" class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="section-title reveal">Contact</h2>
+          <p class="section-intro reveal">Tell us what you need and we will confirm scope, timing and certification requirements.</p>
+          <form id="contact" class="form reveal" novalidate>
+            <div id="form-success" class="form-success" role="status">Thanks, your message has been sent successfully. A Prime Wire engineer will contact you shortly.</div>
+
+            <div class="field">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" autocomplete="name">
+              <p id="error-name" class="error-text" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel">
+              <p id="error-phone" class="error-text" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" autocomplete="email">
+              <p id="error-email" class="error-text" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="service">Service required</label>
+              <select id="service" name="service">
+                <option value="">Select a service</option>
+                <option>Fuse Box Upgrade</option>
+                <option>EV Charger Installation</option>
+                <option>Full Rewiring</option>
+                <option>Emergency Callout</option>
+                <option>Lighting Installation</option>
+                <option>Solar Panels</option>
+              </select>
+              <p id="error-service" class="error-text" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="postcode">London postcode</label>
+              <input id="postcode" name="postcode" type="text" autocomplete="postal-code">
+              <p id="error-postcode" class="error-text" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="message">Project details</label>
+              <textarea id="message" name="message" placeholder="Include issue, property type, and whether you need EIC, EICR, or emergency attendance."></textarea>
+              <p id="error-message" class="error-text" aria-live="polite"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send enquiry</button>
+          </form>
+        </div>
+
+        <aside class="contact-aside reveal">
+          <h3>Prime Wire</h3>
+          <p><strong>Tagline:</strong> Safe, certified, and built to last.</p>
+          <p><strong>Established:</strong> 1997</p>
+          <p><strong>Phone:</strong> <a href="tel:07700923456">07700 923456</a></p>
+          <p><strong>Email:</strong> <a href="mailto:enquires@primewire.co.uk">enquires@primewire.co.uk</a></p>
+          <a class="btn whatsapp-btn" href="https://wa.me/447700923456" target="_blank" rel="noopener noreferrer">WhatsApp Prime Wire</a>
+          <p><strong>Emergency line:</strong> For dangerous faults or total power loss, call immediately for same-day attendance across London.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>Prime Wire</h4>
+        <p>Safe, certified, and built to last.</p>
+        <p>Certified electrical contractor in London since 1997.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#services-page">Services</a>
+        <a href="#about-page">About</a>
+        <a href="#gallery-page">Gallery</a>
+        <a href="#contact-page">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:07700923456">07700 923456</a>
+        <a href="mailto:enquires@primewire.co.uk">enquires@primewire.co.uk</a>
+        <a href="https://wa.me/447700923456" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Prime Wire London. All rights reserved.</div>
+  </footer>
+
+  <a id="backToTop" class="back-to-top" href="#home" aria-label="Back to top">↑</a>
+
+  <script>
+    (function () {
+      var menuToggle = document.querySelector(".menu-toggle");
+      var mobileMenu = document.getElementById("mobile-menu");
+      var backToTop = document.getElementById("backToTop");
+      var filterButtons = document.querySelectorAll(".filter-btn");
+      var galleryCards = document.querySelectorAll(".gallery-card");
+      var revealItems = document.querySelectorAll(".reveal");
+      var form = document.getElementById("contact");
+      var successBox = document.getElementById("form-success");
+
+      function closeMenu() {
+        if (!menuToggle || !mobileMenu) return;
+        menuToggle.setAttribute("aria-expanded", "false");
+        mobileMenu.classList.remove("open");
+      }
+
+      if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener("click", function () {
+          var expanded = menuToggle.getAttribute("aria-expanded") === "true";
+          menuToggle.setAttribute("aria-expanded", expanded ? "false" : "true");
+          mobileMenu.classList.toggle("open");
+        });
+
+        mobileMenu.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", closeMenu);
+        });
+      }
+
+      window.addEventListener("scroll", function () {
+        if (!backToTop) return;
+        backToTop.classList.toggle("visible", window.scrollY > 400);
+      });
+
+      if (backToTop) {
+        backToTop.addEventListener("click", function (event) {
+          event.preventDefault();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      if (revealItems.length) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1, rootMargin: "0px 0px -9% 0px" });
+
+        revealItems.forEach(function (item) {
+          observer.observe(item);
+        });
+      }
+
+      filterButtons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          var selected = button.getAttribute("data-filter");
+          filterButtons.forEach(function (btn) { btn.classList.remove("active"); });
+          button.classList.add("active");
+
+          galleryCards.forEach(function (card) {
+            var category = card.getAttribute("data-category");
+            var show = selected === "all" || selected === category;
+            card.style.display = show ? "flex" : "none";
+          });
+        });
+      });
+
+      function setError(field, message) {
+        var el = document.getElementById("error-" + field);
+        if (el) el.textContent = message;
+      }
+
+      function clearErrors() {
+        ["name", "phone", "email", "service", "postcode", "message"].forEach(function (field) {
+          setError(field, "");
+        });
+      }
+
+      function validEmail(value) {
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+      }
+
+      function validPhone(value) {
+        return /^(\+44|0)[\d\s()-]{9,}$/.test(value);
+      }
+
+      function validPostcode(value) {
+        return /^[A-Z]{1,2}\d[A-Z\d]?\s?\d[A-Z]{2}$/i.test(value);
+      }
+
+      if (form) {
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+          clearErrors();
+          if (successBox) successBox.classList.remove("show");
+
+          var name = document.getElementById("name").value.trim();
+          var phone = document.getElementById("phone").value.trim();
+          var email = document.getElementById("email").value.trim();
+          var service = document.getElementById("service").value.trim();
+          var postcode = document.getElementById("postcode").value.trim();
+          var message = document.getElementById("message").value.trim();
+          var hasError = false;
+
+          if (!name) {
+            setError("name", "Enter your full name so we can issue an accurate quote.");
+            hasError = true;
+          }
+
+          if (!phone) {
+            setError("phone", "Enter a contact number for urgent call-back.");
+            hasError = true;
+          } else if (!validPhone(phone)) {
+            setError("phone", "Enter a valid UK number, for example 07700 923456.");
+            hasError = true;
+          }
+
+          if (!email) {
+            setError("email", "Enter your email so we can send written confirmation.");
+            hasError = true;
+          } else if (!validEmail(email)) {
+            setError("email", "Use a valid email format, for example name@domain.co.uk.");
+            hasError = true;
+          }
+
+          if (!service) {
+            setError("service", "Select the service you need.");
+            hasError = true;
+          }
+
+          if (!postcode) {
+            setError("postcode", "Enter your London postcode so we can schedule correctly.");
+            hasError = true;
+          } else if (!validPostcode(postcode)) {
+            setError("postcode", "Enter a valid UK postcode, for example SW1A 1AA.");
+            hasError = true;
+          }
+
+          if (!message) {
+            setError("message", "Describe the electrical issue and required certification.");
+            hasError = true;
+          } else if (message.length < 30) {
+            setError("message", "Add at least 30 characters so we can assess scope properly.");
+            hasError = true;
+          }
+
+          if (hasError) return;
+
+          if (successBox) {
+            successBox.classList.add("show");
+            successBox.scrollIntoView({ behavior: "smooth", block: "center" });
+          }
+
+          form.reset();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
+
